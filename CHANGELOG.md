@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.7.5](https://github.com/syrizelink/OpenFic/compare/v0.7.4...v0.7.5) (2026-07-25)
+
+
+### 🐛 问题修复
+
+* **desktop:** 为桌面端运行环境添加国内下载源 ([#126](https://github.com/syrizelink/OpenFic/issues/126)) ([5ba142e](https://github.com/syrizelink/OpenFic/commit/5ba142e50d5fef9f6f425d56cc5612264fe09d14))
+
+
+### 🔧 杂项
+
+* **frontend:** 添加系统默认字体选项 ([#128](https://github.com/syrizelink/OpenFic/issues/128)) ([3980ee2](https://github.com/syrizelink/OpenFic/commit/3980ee2af3d85c66016b0d2ada45c7058596ef8c))
+
 ## [0.7.4](https://github.com/syrizelink/OpenFic/compare/v0.7.3...v0.7.4) (2026-07-25)
 
 
